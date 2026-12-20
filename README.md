@@ -70,6 +70,6 @@ git commit -am "Release 0.2.3" && git push origin main
 ```
 
 The release workflow tags the commit as `v<VERSION>`, runs the tests, builds and
-pushes `ghcr.io/olekgoli/emby-date-sync:<tag>`, resolves the digest, and opens a
-deployment PR against `olekgoli/homelab`. Pushing a `v*.*.*` tag by hand still
+pushes `ghcr.io/olekgoli/emby-date-sync:<tag>`. It does not deploy the image.
+Pushing a `v*.*.*` tag by hand still
 works, and "Run workflow" on the Release action re-runs the current version.
